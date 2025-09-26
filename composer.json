@@ -1,0 +1,23 @@
+{
+    "name": "user/student-management-system",
+    "description": "A responsive Student Management System in PHP + MySQL.",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Jules",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "chillerlan/php-qrcode": "^5.0"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": {
+            "*": "dist"
+        },
+        "sort-packages": true
+    }
+}
